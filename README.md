@@ -2,13 +2,13 @@
 
 《明日方舟》阿米娅_寰宇独奏主题双面艺术 PCB；
 
+**下载工程**　点击仓库右侧的 **[Releases](https://github.com/ElysiaLovelace/Amiya-PCB/releases/download/V1.0/Amiya-v1.0.epro2)**，在最新版本的 **Assets** 中选择 **Amiya-v1.0.epro2**。源码压缩包不含工程；
+
 ## 注意事项
 
 ![一定要备注丝印优先。一定要确认生产稿。](images/notice.svg)
 
 ![生产稿核对参考图：顶层实物仿真图](images/production.jpg)
-
-**下载工程**　点击仓库右侧的 **Releases**，在最新版本的 **Assets** 中选择 **Amiya-v1.0.epro2**。源码压缩包不含工程。
 
 > 仅限个人学习、收藏和自用打样。可向板厂支付正常加工费，禁止商用、转卖、收费代打和团购分摊。详见[使用条款](LICENSE)。
 
